@@ -255,7 +255,7 @@
                 "open_issues": 20,
                 "owner": "liammclennan",
                 "repo": "JavaScript-Koans",
-                "stars": 1383,
+                "stars": 1382,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:40:46.810Z"
@@ -279,11 +279,11 @@
                 "id": 2881789,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-24T13:57:02Z",
-                "open_issues": 512,
+                "last_commit": "2026-11-30T10:11:08Z",
+                "open_issues": 511,
                 "owner": "geekcomputers",
                 "repo": "Python",
-                "stars": 35531,
+                "stars": 35534,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:40:46.810Z"
@@ -300,11 +300,11 @@
                 "id": 83516498,
                 "language": "Jupyter Notebook",
                 "license": "MIT",
-                "last_commit": "2026-11-28T20:12:19Z",
+                "last_commit": "2026-11-30T06:21:24Z",
                 "open_issues": 32,
                 "owner": "norvig",
                 "repo": "pytudes",
-                "stars": 24438,
+                "stars": 24440,
                 "topics": [
                   "demonstrate-skills",
                   "practice",
@@ -331,7 +331,7 @@
                 "open_issues": 44,
                 "owner": "trekhleb",
                 "repo": "learn-python",
-                "stars": 18620,
+                "stars": 18627,
                 "topics": [
                   "learning",
                   "learning-by-doing",
@@ -359,7 +359,7 @@
                 "open_issues": 29,
                 "owner": "gregmalcolm",
                 "repo": "python_koans",
-                "stars": 5136,
+                "stars": 5137,
                 "topics": [
                   "koans",
                   "python"
@@ -439,7 +439,7 @@
                 "open_issues": 38,
                 "owner": "rust-lang",
                 "repo": "rustlings",
-                "stars": 64856,
+                "stars": 64865,
                 "topics": [
                   "beginner-friendly",
                   "exercises",
@@ -462,10 +462,10 @@
                 "language": "Handlebars",
                 "license": "Apache-2.0",
                 "last_commit": "2026-09-29T13:34:34Z",
-                "open_issues": 87,
+                "open_issues": 88,
                 "owner": "rust-lang",
                 "repo": "rust-by-example",
-                "stars": 8167,
+                "stars": 8166,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:40:46.810Z"
@@ -521,7 +521,7 @@
                 "open_issues": 2,
                 "owner": "ratfactor",
                 "repo": "ziglings",
-                "stars": 4677,
+                "stars": 4676,
                 "topics": [
                   "beginner-friendly",
                   "educational",
@@ -612,7 +612,7 @@
                 "open_issues": 7,
                 "owner": "PowerShellOrg",
                 "repo": "PSKoans",
-                "stars": 1887,
+                "stars": 1888,
                 "topics": [
                   "hacktoberfest",
                   "koans",
@@ -681,7 +681,7 @@
                 "open_issues": 1,
                 "owner": "sleepyfox",
                 "repo": "coffeescript-koans",
-                "stars": 445,
+                "stars": 444,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:40:46.810Z"
@@ -919,7 +919,7 @@
             "open_issues": 2,
             "owner": "gboeing",
             "repo": "osmnx-examples",
-            "stars": 1900,
+            "stars": 1899,
             "topics": [
               "accessibility",
               "binder",
@@ -1130,7 +1130,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T13:26:23.392Z",
+    "last_updated": "2026-11-30T15:31:03.969Z",
     "original_repository_info": {
       "archived": false,
       "description": "😎 A curated list of example-based learning resources.",
