@@ -21,7 +21,7 @@
                 "open_issues": 0,
                 "owner": "KazeTachinuu",
                 "repo": "asmlings",
-                "stars": 14,
+                "stars": 15,
                 "topics": [
                   "asm",
                   "assembly",
@@ -231,10 +231,10 @@
                 "language": "JavaScript",
                 "license": "MIT",
                 "last_commit": "2024-06-28T06:21:46Z",
-                "open_issues": 82,
+                "open_issues": 81,
                 "owner": "mrdavidlaing",
                 "repo": "javascript-koans",
-                "stars": 2412,
+                "stars": 2413,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:40:46.810Z"
@@ -283,7 +283,7 @@
                 "open_issues": 512,
                 "owner": "geekcomputers",
                 "repo": "Python",
-                "stars": 35532,
+                "stars": 35535,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:40:46.810Z"
@@ -300,11 +300,11 @@
                 "id": 83516498,
                 "language": "Jupyter Notebook",
                 "license": "MIT",
-                "last_commit": "2026-12-01T06:07:52Z",
-                "open_issues": 32,
+                "last_commit": "2026-12-02T22:12:38Z",
+                "open_issues": 33,
                 "owner": "norvig",
                 "repo": "pytudes",
-                "stars": 24440,
+                "stars": 24442,
                 "topics": [
                   "demonstrate-skills",
                   "practice",
@@ -331,7 +331,7 @@
                 "open_issues": 44,
                 "owner": "trekhleb",
                 "repo": "learn-python",
-                "stars": 18634,
+                "stars": 18645,
                 "topics": [
                   "learning",
                   "learning-by-doing",
@@ -439,7 +439,7 @@
                 "open_issues": 36,
                 "owner": "rust-lang",
                 "repo": "rustlings",
-                "stars": 64874,
+                "stars": 64899,
                 "topics": [
                   "beginner-friendly",
                   "exercises",
@@ -462,10 +462,10 @@
                 "language": "Handlebars",
                 "license": "Apache-2.0",
                 "last_commit": "2026-09-29T13:34:34Z",
-                "open_issues": 88,
+                "open_issues": 89,
                 "owner": "rust-lang",
                 "repo": "rust-by-example",
-                "stars": 8170,
+                "stars": 8173,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:40:46.810Z"
@@ -521,7 +521,7 @@
                 "open_issues": 2,
                 "owner": "ratfactor",
                 "repo": "ziglings",
-                "stars": 4676,
+                "stars": 4675,
                 "topics": [
                   "beginner-friendly",
                   "educational",
@@ -1028,7 +1028,7 @@
             "open_issues": 8,
             "owner": "chaselambda",
             "repo": "makefiletutorial",
-            "stars": 6024,
+            "stars": 6025,
             "topics": []
           },
           "first_seen": "2026-08-28T16:40:46.810Z"
@@ -1052,10 +1052,10 @@
             "language": "JavaScript",
             "license": "Apache-2.0",
             "last_commit": "2026-07-30T15:21:47Z",
-            "open_issues": 125,
+            "open_issues": 126,
             "owner": "googleworkspace",
             "repo": "apps-script-samples",
-            "stars": 5275,
+            "stars": 5276,
             "topics": [
               "adminsdk",
               "apps-script",
@@ -1130,7 +1130,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T22:41:05.103Z",
+    "last_updated": "2026-12-03T03:51:46.284Z",
     "original_repository_info": {
       "archived": false,
       "description": "😎 A curated list of example-based learning resources.",
